@@ -461,8 +461,8 @@ Logs são exibidos no console em desenvolvimento. Em produção, configure um si
 - **LinkedIn**: [Dev Melo](https://www.linkedin.com/in/devmelo/)
 
 ### Links Úteis
-- [README Principal](README.md)
-- [Guia de Testes](TESTING_SUMMARY.md)
+- [README Principal](https://github.com/caua-mendonca/APL_PCD_API/tree/master)
+- [Guia de Testes](https://github.com/caua-mendonca/APL_PCD_API/blob/master/src/test/README.md)
 - [Guia Frontend](API_FRONTEND_GUIDE.md)
 
 ---
